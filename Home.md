@@ -9,6 +9,7 @@
 * Visual Literacy: 7
 * Labriola: 8
 * Arizona Collection: 2
+* Thunderbird: 10
 
 **Collection Management**
 * Processed=257
@@ -26,9 +27,9 @@
 * DVD: 1335
 * VHS Tapes: 1336
 * Linear Feet=278 
-** Photographic Prints=280
-** Photographic Slides=281
-** Photographs=1301
+* Photographic Prints=280
+* Photographic Slides=281
+* Photographs=1301
 
 **Event Types**
 * 289 acknowledgement_sent
